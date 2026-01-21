@@ -126,15 +126,4 @@ Notes
 	•	This project is a quiz builder (not a quiz solving system).
 	•	Quiz detail page shows questions in read-only mode.
 
----
-
-## Screenshots
-
-### Quizzes list
-![Quizzes list](screenshots/quizzes.png)
-
-### Create quiz
-![Create quiz](screenshots/create.png)
-
-### Quiz detail
-![Quiz detail](screenshots/detail.png)
+⸻
