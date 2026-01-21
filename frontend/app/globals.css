@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* ---------- Base theme variables ---------- */
+:root {
+  --bg: 248 250 252; /* slate-50 */
+  --card: 255 255 255;
+  --text: 15 23 42; /* slate-900 */
+  --muted: 100 116 139; /* slate-500 */
+  --border: 226 232 240; /* slate-200 */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: 9 9 11; /* zinc-950 */
+    --card: 24 24 27; /* zinc-900 */
+    --text: 244 244 245; /* zinc-100 */
+    --muted: 161 161 170; /* zinc-400 */
+    --border: 39 39 42; /* zinc-800 */
+  }
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+}
